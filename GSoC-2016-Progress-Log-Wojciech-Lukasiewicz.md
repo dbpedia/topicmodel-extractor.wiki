@@ -6,3 +6,4 @@ On this wiki page you'll find the progress updates on GSoC project _Combining DB
 * [Week 4](/dbpedia/topicmodel-extractor/wiki/Week-04:-13.06‐19.06)
 * [Week 5](/dbpedia/topicmodel-extractor/wiki/Week-05:-20.06‐26.06)
 * [Week 6](/dbpedia/topicmodel-extractor/wiki/Week-06:-27.06‐03.07)
+* [Week 7](/dbpedia/topicmodel-extractor/wiki/Week-07:-04.07‐10.07)
