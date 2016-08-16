@@ -10,6 +10,8 @@ On this wiki page you'll find the progress updates on GSoC project _Combining DB
 * [Week 8](/dbpedia/topicmodel-extractor/wiki/Week-08:-11.07‐17.07)
 * [Week 9](/dbpedia/topicmodel-extractor/wiki/Week-09:-18.07‐24.07)
 * [Week 10](/dbpedia/topicmodel-extractor/wiki/Week-10:-25.07‐31.07)
+* [Week 12](/dbpedia/topicmodel-extractor/wiki/Week-12:-08.08‐14.08)
+* [Week 13](/dbpedia/topicmodel-extractor/wiki/Week-13:-15.08‐21.08)
 
 
-For the sake of complete GSoC product submission, [here](https://github.com/dbpedia/topicmodel-extractor/commits/develop?author=wojtuch) you can find the complete list of code contributions.
+For the sake of proper GSoC work product submission, [here](https://github.com/dbpedia/topicmodel-extractor/commits/develop?author=wojtuch) you can find the complete list of code contributions.
