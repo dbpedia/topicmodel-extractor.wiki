@@ -17,7 +17,7 @@ On this wiki page you'll find the progress updates on GSoC project _Combining DB
 
 In order to meet the requirements of GSoC work product submission, [here](https://github.com/dbpedia/topicmodel-extractor/commits/develop?author=wojtuch) you can find the complete list of code contributions.
 
-Forked and extended user interface of DBpedia Spotlight with enabled support of implemented inference service can be found [here](https://wojtuch.github.io/demo/).
+Forked and extended user interface of DBpedia Spotlight with enabled support of implemented inference service can be found [here](http://de.dbpedia.org/spotlight-topics/).
 
 ----
 
